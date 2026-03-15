@@ -32,10 +32,6 @@
 ![Power BI](https://img.shields.io/badge/Power%20BI-Dashboard%20Dev-F2C811?style=flat&logo=powerbi&logoColor=black)
 ![Excel](https://img.shields.io/badge/Excel-Advanced-217346?style=flat&logo=microsoftexcel&logoColor=white)
 
-**Machine Learning & NLP**
-
-![Scikit-learn](https://img.shields.io/badge/Scikit--learn-ML%20Pipelines-F7931E?style=flat&logo=scikitlearn&logoColor=white)
-![NLP](https://img.shields.io/badge/NLP-Tokenization%20%7C%20Stopwords-blueviolet?style=flat)
 
 **Web & Cloud**
 
